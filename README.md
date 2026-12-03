@@ -43,12 +43,12 @@ Each branch is elaborated separately.
 
 ## Skills variants
 
-| Skill name                                                   | Description                                                                              |
-|--------------------------------------------------------------|------------------------------------------------------------------------------------------|
-| [decision-driven-elaboration](./decision-driven-elaboration) | original minimalistic skill; EARS requirements                                           |
-| decision-driven-elaboration-model                            | original + model section in branch template                                              |
-| decision-driven-elaboration-invariants                       | additionally supports requirements in the form of declarative invariant / business rules |
-| decision-driven-elaboration-v2                               | WIP; bigger experimental rewrite                                                         |
+| Skill name                                                                         | Description                                                                              |
+|------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------|
+| [decision-driven-elaboration](./decision-driven-elaboration)                       | original minimalistic skill; EARS requirements                                           |
+| [decision-driven-elaboration-model](./decision-driven-elaboration-model)           | original + model section in branch template                                              |
+| [decision-driven-elaboration-invariants](./decision-driven-elaboration-invariants) | additionally supports requirements in the form of declarative invariant / business rules |
+| [decision-driven-elaboration-v2](./decision-driven-elaboration-v2)                 | WIP; bigger experimental rewrite                                                         |
 
 
 ## Usage Example
