@@ -1,5 +1,5 @@
 ---
-name: decision-driven-elaboration
+name: decision-driven-elaboration-invariants
 description: Collaboratively elaborate vague product or system intent into explicit behavioral decisions and structured, testable requirements. Use when a user wants to discuss a feature before writing requirements, resolve ambiguities one decision at a time, refine a specification iteratively, or turn agreed choices into concise declarative invariants and EARS requirements.
 ---
 
