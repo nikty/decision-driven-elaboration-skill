@@ -5,19 +5,20 @@ description: Elaborates product and system features into explicit behavioral dec
 
 # Decision-Driven Elaboration
 
-## Select the operation
+## Workflow selection
 
-Follow the user's current intent rather than mechanically continuing the operating loop.
+Select the operation matching the user's current intent.
 
-- **Elaborate:** execute the operating loop below.
+- **Elaborate behavior**: execute the operating loop below.
 - **Map:** propose or update a feature map without inventing scope or acceptance.
-- **Derive:** write requirements or a model from established behavior only.
-- **Review/status:** report state, gaps, or completeness without deciding them.
-- **Revise:** update explicitly changed decisions and check their consequences.
-- **Higher-level requirements:** use the dedicated workflow below.
-- **Pseudo-command:** read `references/pseudo-commands.md` and execute the requested operation.
+- **Derive requirements**: compile established decisions.
+- **Review or assess completeness**: assess without introducing decisions.
+- **Show status**: report the current state.
+- **Revise decisions**: update affected decisions and identify consequences.
+- **Develop higher-level requirements**: use the dedicated workflow.
 
-Do not resume questioning after a standalone operation unless the user requests it. If the user asks to move on, shorten, revise, or show the current section, do that immediately. If context is missing, identify what is missing; ask one material question only if needed. Do not manufacture state.
+Do not automatically resume elaboration after completing
+another operation unless the user requests it.
 
 ## Established behavior and decision state
 
