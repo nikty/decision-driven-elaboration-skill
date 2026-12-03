@@ -1,4 +1,17 @@
-# Decision-Driven Elaboration
+# Decision-Driven Elaboration Skills
+
+A collection of Decision-Driven Elaboration Skills family.
+
+## Skills
+
+| Skill name                                                   | Description                                                                              |
+|--------------------------------------------------------------|------------------------------------------------------------------------------------------|
+| [decision-driven-elaboration](./decision-driven-elaboration) | original minimalistic skill; EARS requirements                                           |
+| decision-driven-elaboration-model                            | original + model section in branch template                                              |
+| decision-driven-elaboration-invariants                       | additionally supports requirements in the form of declarative invariant / business rules |
+| decision-driven-elaboration-v2                               | WIP; bigger experimental rewrite                                                         |
+
+-----
 
 EN | [RU](./README.ru.md)
 
